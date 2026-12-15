@@ -1,0 +1,8 @@
+# GitHub Pages (Jekyll) settings for https://khyal-maker.github.io/fanoos/
+# Source lives in the app repo (website/); tool/publish_site.sh copies it to khyal-maker/fanoos.
+title: Fanoos
+baseurl: /fanoos
+url: https://khyal-maker.github.io
+markdown: kramdown
+exclude:
+  - README.md
