@@ -16,7 +16,7 @@ Fanoos is a learning app for iPhone, iPad and Android. Short lessons, friendly g
 
 Every instruction is spoken, so children who can't read yet can play. The app is in English and Arabic.
 
-**No ads, no in-app purchases, no accounts, no tracking.** Fanoos works offline and sends nothing over the internet. Settings sit in a parent area behind a grown-up check.
+**No ads, no in-app purchases, no accounts, no tracking.** Fanoos itself sends nothing over the internet, and works offline once your device has an Arabic voice. Settings sit in a parent area behind a grown-up check.
 
 - [Help for parents](support/)
 - [Privacy policy](privacy/)
@@ -40,7 +40,7 @@ Questions or a mistake to report? Write to support@parkvero.com.
 
 كل التعليمات مسموعة، فيستطيع اللعب حتى من لا يقرأ بعد. التطبيق بالعربية والإنجليزية.
 
-**لا إعلانات ولا مشتريات داخل التطبيق ولا حسابات ولا تتبّع.** يعمل فانوس دون إنترنت ولا يرسل شيئًا عبره. والإعدادات في منطقة الوالدين خلف سؤال للكبار.
+**لا إعلانات ولا مشتريات داخل التطبيق ولا حسابات ولا تتبّع.** فانوس نفسه لا يرسل شيئًا عبر الإنترنت، ويعمل دونه متى كان في جهازك صوت عربي. والإعدادات في منطقة الوالدين خلف سؤال للكبار.
 
 - [مساعدة للوالدين](support/#ar)
 - [سياسة الخصوصية](privacy/#ar)

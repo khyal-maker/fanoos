@@ -10,7 +10,7 @@ permalink: /support/
 
 ## The parent area
 
-Tap the **lock** at the top of the home screen and answer the grown-up check (type the number shown, in digits). There you can see your child's progress and change their settings: name and picture, app language, today's goal and a daily time limit. When the time is up, a grown-up can give a few more minutes from the parent area.
+Tap the **lock** at the top of the home screen and answer the grown-up check (type the number shown, in digits). There you can see your child's progress and change their settings: name and picture, app language, today's goal and a daily time limit. When the time is up, a grown-up can give a few more minutes from the parent area, or another child with time left can take over.
 
 ## More than one child
 
@@ -26,7 +26,7 @@ Please tell us, especially in anything about the deen. In the parent area, open 
 
 ## No sound?
 
-Turn up the volume and check the phone isn't on silent. Letters and vowels play recorded voices; other words use the device's own voice, which some devices need to download in their settings (text-to-speech).
+Turn up the volume and check the phone isn't on silent. Letters and vowels play recorded voices; other words use the device's own voice, which some devices need to download once. If the Arabic voice is missing, open **Arabic voice** in the parent area to see how to add it.
 
 ## Deleting data
 
@@ -42,7 +42,7 @@ Everything is saved only on the device. In the parent area you can remove one ch
 
 ### منطقة الوالدين
 
-اضغط **القفل** أعلى الشاشة الرئيسية وأجب عن سؤال الكبار (اكتب الرقم الظاهر بالأرقام). هناك ترى تقدّم طفلك وتغيّر إعداداته: الاسم والصورة، ولغة التطبيق، وهدف اليوم، وحدّ الوقت اليومي. وعند انتهاء الوقت يستطيع أحد الكبار إعطاء دقائق إضافية من منطقة الوالدين.
+اضغط **القفل** أعلى الشاشة الرئيسية وأجب عن سؤال الكبار (اكتب الرقم الظاهر بالأرقام). هناك ترى تقدّم طفلك وتغيّر إعداداته: الاسم والصورة، ولغة التطبيق، وهدف اليوم، وحدّ الوقت اليومي. وعند انتهاء الوقت يستطيع أحد الكبار إعطاء دقائق إضافية من منطقة الوالدين، أو يتابع طفل آخر بقي له وقت.
 
 ### أكثر من طفل
 
@@ -58,7 +58,7 @@ Everything is saved only on the device. In the parent area you can remove one ch
 
 ### لا يوجد صوت؟
 
-ارفع الصوت وتأكّد أن الجهاز ليس على الوضع الصامت. الحروف والحركات بأصوات مسجّلة، وبقية الكلمات بصوت الجهاز نفسه، وقد يحتاج بعض الأجهزة إلى تنزيله من الإعدادات (تحويل النص إلى كلام).
+ارفع الصوت وتأكّد أن الجهاز ليس على الوضع الصامت. الحروف والحركات بأصوات مسجّلة، وبقية الكلمات بصوت الجهاز نفسه، وقد يحتاج بعض الأجهزة إلى تنزيله مرة واحدة. إن لم يكن الصوت العربي موجودًا فافتح **الصوت العربي** في منطقة الوالدين لترى كيف تضيفه.
 
 ### حذف البيانات
 
