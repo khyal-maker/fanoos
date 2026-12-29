@@ -10,7 +10,7 @@ permalink: /audio-credits/
 
 The second voice for letter names, the hamza recording, and the recordings of short and long vowels come from Humanities LibreTexts. Fanoos uses these recordings under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/). We trimmed silence, leveled the loudness, converted the files to mono AAC, and cut some clips from longer recordings.
 
-Many words, questions and stories are read by an AI-generated voice, not a real person.
+Most Arabic words, questions, stories and duas are read by an AI-generated voice, not a real person.
 
 <hr>
 
@@ -20,7 +20,7 @@ Many words, questions and stories are read by an AI-generated voice, not a real 
 
 الصوت الثاني لأسماء الحروف وتسجيل الهمزة وتسجيلات الحركات والمدود مأخوذة من كتب Humanities LibreTexts المذكورة أدناه. يستخدم فانوس هذه التسجيلات بموجب [رخصة المشاع الإبداعي نَسب المُصنَّف 4.0 الدولية](https://creativecommons.org/licenses/by/4.0/deed.ar). حذفنا فترات الصمت، ووحّدنا مستوى الصوت، وحوّلنا الملفات إلى صيغة AAC أحادية القناة، واقتطعنا بعض المقاطع من تسجيلات أطول.
 
-كثير من الكلمات والأسئلة والقصص يقرؤها صوت مولَّد بالذكاء الاصطناعي، وليس صوت شخص حقيقي.
+معظم الكلمات والأسئلة والقصص والأدعية العربية يقرؤها صوت مولَّد بالذكاء الاصطناعي، وليس صوت شخص حقيقي.
 
 </div>
 
