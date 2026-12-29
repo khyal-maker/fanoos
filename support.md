@@ -22,11 +22,11 @@ Each child's app language is set in the parent area. Arabic letters and words ar
 
 ## Found a mistake?
 
-Please tell us, especially in anything about the deen. In the parent area, open **Report a mistake**, choose the land, write what is wrong, and email it to us or copy it. The lessons about Islam are being reviewed by qualified teachers; see **About our content** in the parent area.
+Please tell us, especially in anything about the deen. In the parent area, open **Report a mistake**, choose the land, write what is wrong, and email it to us or copy it. The lessons about Islam have not been checked by a religious teacher yet; see **About our content** in the parent area.
 
 ## No sound?
 
-Turn up the volume and check the phone isn't on silent. Letters and vowels play recorded voices; other words use the device's own voice, which some devices need to download once. If the Arabic voice is missing, open **Arabic voice** in the parent area to see how to add it.
+Turn up the volume and check the phone isn't on silent. Letters, vowels and most Arabic words and stories are recordings in the app. English, the duas and a few other Arabic words use the device's own voice, which some devices need to download once. If the Arabic voice is missing, open **Arabic voice** in the parent area to see how to add it.
 
 ## Deleting data
 
@@ -54,11 +54,11 @@ Everything is saved only on the device. In the parent area you can remove one ch
 
 ### وجدت خطأ؟
 
-أخبرنا من فضلك، خاصة في ما يتعلّق بالدين. افتح **الإبلاغ عن خطأ** في منطقة الوالدين، واختر الأرض، واكتب الخطأ، ثم أرسله إلينا بالبريد أو انسخه. دروس الدين قيد المراجعة عند معلّمين مؤهّلين؛ انظر **عن محتوانا** في منطقة الوالدين.
+أخبرنا من فضلك، خاصة في ما يتعلّق بالدين. افتح **الإبلاغ عن خطأ** في منطقة الوالدين، واختر الأرض، واكتب الخطأ، ثم أرسله إلينا بالبريد أو انسخه. لم يراجع دروسَ الدين معلّمٌ شرعي بعد؛ انظر **عن محتوانا** في منطقة الوالدين.
 
 ### لا يوجد صوت؟
 
-ارفع الصوت وتأكّد أن الجهاز ليس على الوضع الصامت. الحروف والحركات بأصوات مسجّلة، وبقية الكلمات بصوت الجهاز نفسه، وقد يحتاج بعض الأجهزة إلى تنزيله مرة واحدة. إن لم يكن الصوت العربي موجودًا فافتح **الصوت العربي** في منطقة الوالدين لترى كيف تضيفه.
+ارفع الصوت وتأكّد أن الجهاز ليس على الوضع الصامت. الحروف والحركات ومعظم الكلمات والقصص العربية مسجّلة في التطبيق. أما الإنجليزية والأدعية وكلمات عربية قليلة أخرى فبصوت الجهاز نفسه، وقد يحتاج بعض الأجهزة إلى تنزيله مرة واحدة. إن لم يكن الصوت العربي موجودًا فافتح **الصوت العربي** في منطقة الوالدين لترى كيف تضيفه.
 
 ### حذف البيانات
 

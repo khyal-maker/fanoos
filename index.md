@@ -18,6 +18,8 @@ Every instruction is spoken, so children who can't read yet can play. The app is
 
 **No ads, no in-app purchases, no accounts, no tracking.** Fanoos itself sends nothing over the internet, and works offline once your device has an Arabic voice. Settings sit in a parent area behind a grown-up check.
 
+**Good to know.** A religious teacher has not checked the lessons yet: please go through them with your child and tell us about any mistake. In Arabic, many words, questions and stories are read by an AI-generated voice ([audio credits](audio-credits/)).
+
 - [Help for parents](support/)
 - [Privacy policy](privacy/)
 
@@ -41,6 +43,8 @@ Questions or a mistake to report? Write to support@parkvero.com.
 كل التعليمات مسموعة، فيستطيع اللعب حتى من لا يقرأ بعد. التطبيق بالعربية والإنجليزية.
 
 **لا إعلانات ولا مشتريات داخل التطبيق ولا حسابات ولا تتبّع.** فانوس نفسه لا يرسل شيئًا عبر الإنترنت، ويعمل دونه متى كان في جهازك صوت عربي. والإعدادات في منطقة الوالدين خلف سؤال للكبار.
+
+**من المهم أن تعرف.** لم يراجع الدروسَ معلّمٌ شرعي بعد: نرجو أن تتابعها مع طفلك وأن تخبرنا بأي خطأ. وكثير من الكلمات والأسئلة والقصص العربية يقرؤها صوت مولَّد بالذكاء الاصطناعي ([مصادر الأصوات](audio-credits/#ar)).
 
 - [مساعدة للوالدين](support/#ar)
 - [سياسة الخصوصية](privacy/#ar)
