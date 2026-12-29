@@ -29,3 +29,6 @@ Most Arabic words, questions, stories and duas are read by an AI-generated voice
 - [*Arabic Level One*](https://human.libretexts.org/Bookshelves/Languages/Arabic/Arabic_Level_One) by Hana Kassas (Hanaa Alkassas).
 - [*Introduction to Arabic*, section 4.1](https://human.libretexts.org/Bookshelves/Languages/Arabic/Introduction_to_Arabic/04:_The_Family___Al_Usrah/4.01:_Letters) by Hana Kassas, Layla Bahar Al-Aloom, Sameera Murtada, Maysaa Toma, and Roula Aoneh.
 - [*Introduction to Arabic II*, section 1.1](<https://human.libretexts.org/Bookshelves/Languages/Arabic/Introduction_to_Arabic_II_(Hanaa_Alkassas_Layla_Bahar_Al-Aloom_and_Samira_Murtada)/01:_Myself_and_My_Family/1.01:_Introduction>) by Hanaa Alkassas, Layla Bahar Al-Aloom, and Samira Murtada.
+
+
+Created by Khyal Inc.
